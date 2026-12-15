@@ -56,3 +56,19 @@ def reverse_text(text: str) -> str:
     :return: рядок із символами у зворотному порядку
     """
     return text[::-1]
+
+
+def power(base: float, exp: int) -> float:
+    """Піднести base до цілого невід'ємного степеня exp (base ** exp).
+
+    :param base: основа степеня
+    :param exp: невід'ємний цілий показник
+    :return: результат піднесення до степеня
+    :raises ValueError: якщо exp < 0
+    """
+    if exp < 0:
+        raise ValueError("Показник степеня має бути невід'ємним")
+    result = 1.0
+    for _ in range(exp):
+        result *= base
+    return result
